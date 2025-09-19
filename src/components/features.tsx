@@ -20,7 +20,7 @@ const Features = () => {
                         featureData.map((data, id) => (
                             <div
                                 key={data.id}
-                                className="flex flex-col justify-between gap-8 bg-[#fff] rounded-2xl p-6 border border-border max-w-[24.6875rem] h-full  shadow-[0px_4px_8px_0px_rgba(36,36,36,0.05)]"
+                                className="flex flex-col justify-between gap-8 bg-primary-text rounded-2xl p-6 border border-border max-w-[24.6875rem] h-full  shadow-[0px_4px_8px_0px_rgba(36,36,36,0.05)]"
                             >
                                 {/* Top content */}
                                 <div>
