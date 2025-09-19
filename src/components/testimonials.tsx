@@ -80,8 +80,8 @@ const TestimonialsSection = () => {
         {/* Section Header */}
         <div className="">
           <Header
-            // title="Our Testimonials"
-            // description="Testimonials"
+            title="Testimonials"
+            description="Spoiler alert: they loved it"
           />
         </div>
 

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react"; // hamburger icon and close icon
 import { useState } from "react";
 import Logo from "./Icons/logo";
+import Wrapper from "./Wrapper";
 
 const MainHeader = () => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -13,12 +14,12 @@ const MainHeader = () => {
     };
 
     return (
-        <>
-            <div className="flex items-center justify-between lg:mx-9 xl:mx-[3.125rem] mt-7 pl-4 xl:pl-[2.8125rem] pr-[1.625rem] py-5 rounded-xl bg-white/25 backdrop-blur-[4.375rem]">
+        <Wrapper>
+            <div className="container mx-auto w-full flex items-center justify-between lg:mx-9 xl:mx-[3.125rem] mt-7 pl-4 xl:pl-[2.8125rem] pr-[1.625rem] py-5 rounded-xl bg-white/25 backdrop-blur-[4.375rem]">
                 {/* Logo */}
                 <div>
                     <Link href="/">
-                        <Logo fill="#0F0D15" />
+                        <Logo fill="#0F0D15" width="47" height="40" className="" />
                     </Link>
                 </div>
 
@@ -59,7 +60,7 @@ const MainHeader = () => {
                     </div>
                 </div>
             )}
-        </>
+        </Wrapper>
     );
 };
 

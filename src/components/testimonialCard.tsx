@@ -39,7 +39,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   };
 
   const getContentClasses = () => {
-    let baseClasses = "bg-background rounded-xl p-6 space-y-[6.3125rem] transition-all duration-300";
+    let baseClasses = "bg-white rounded-xl p-6 space-y-[6.3125rem] transition-all duration-300";
 
     if (isHovered) {
       return `${baseClasses} shadow-lg border-2 border-primary/20`;

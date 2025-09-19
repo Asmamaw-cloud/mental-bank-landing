@@ -10,16 +10,15 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="">
+    <div className="w-full">
       {/* <MainHeader/> */}
       <Hero/>
       <Features/>
-      {/* 
       <HowItWork/>
       <Faq/>
       <Testimonials/>
-      <Cta/>
-      <Footer/> */}
+      <Cta/>       
+      <Footer/>
     </div>
   );
 }
