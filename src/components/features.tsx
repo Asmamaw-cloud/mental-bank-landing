@@ -1,7 +1,6 @@
 
 import featureData from "@/data/featureData.json"
 import Image from "next/image"
-import Person from "./Icons/Person"
 import Header from "./header"
 
 
@@ -17,7 +16,7 @@ const Features = () => {
                />
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-9 max-w-[81.375rem] justify-items-center mx-auto">
                     {
-                        featureData.map((data, id) => (
+                        featureData.map((data) => (
                             <div
                                 key={data.id}
                                 className="flex flex-col justify-between gap-8 bg-primary-text rounded-2xl p-6 border border-border max-w-[24.6875rem] h-full  shadow-[0px_4px_8px_0px_rgba(36,36,36,0.05)]"

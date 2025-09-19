@@ -23,7 +23,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
 }) => {
   // Dynamic styling based on hover state
   const getCardClasses = () => {
-    let baseClasses = "flex flex-col bg-background space-y-1 transition-all duration-300";
+    const baseClasses = "flex flex-col bg-background space-y-1 transition-all duration-300";
 
     if (isHovered) {
       return `${baseClasses} transform`;
@@ -39,7 +39,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
   };
 
   const getContentClasses = () => {
-    let baseClasses = "bg-white rounded-xl p-6 space-y-[6.3125rem] transition-all duration-300";
+  const baseClasses = "bg-white rounded-xl p-6 space-y-[6.3125rem] transition-all duration-300";
 
     if (isHovered) {
       return `${baseClasses} shadow-lg border-2 border-primary/20`;
@@ -58,7 +58,7 @@ const TestimonialCard: React.FC<TestimonialCardProps> = ({
         <div className="w-[1px] bg-[#14141426] rounded-full"></div>
         <div className={`${getContentClasses()} ${className}`}>
           <p className={`transition-all duration-300 ${isHovered ? 'text-[#242424] font-medium' : 'text-[#242424]'}`}>
-            "{description}"
+            {description}
           </p>
           <div className="flex items-center space-x-4">
             {/* Profile Picture */}
