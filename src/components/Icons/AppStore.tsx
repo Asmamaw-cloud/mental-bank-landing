@@ -1,4 +1,4 @@
-const AppStore = ({className}) => {
+const AppStore = ({className}: {className: string}) => {
 
     return (
 

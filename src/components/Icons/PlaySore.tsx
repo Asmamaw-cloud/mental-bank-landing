@@ -1,4 +1,4 @@
-const PlayStore = ({className}) => {
+const PlayStore = ({className}: {className: string}) => {
 
 
     return (
